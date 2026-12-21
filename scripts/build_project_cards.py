@@ -20,6 +20,16 @@ FEATURED = [
         "tags": ["Flutter", "Dart", "Bitmask DP", "UPI"],
     },
     {
+        "repo": "attendflow",
+        "title": "AttendFlow",
+        "kicker": "MOBILE · UTILITY",
+        "accent": "#6366F1",
+        "badge": "CI/CD ✓",
+        "fallback_lang": "Dart",
+        "desc": "Offline-first Flutter attendance tracker with exact integer bunk & recovery math, a live What-If simulator, custom targets, and shareable reports.",
+        "tags": ["Flutter", "Dart", "Exact Math", "CI/CD"],
+    },
+    {
         "repo": "budget-planner",
         "title": "Budget Planner",
         "kicker": "FULL-STACK WEB",
@@ -117,9 +127,10 @@ def render_card(item: dict, meta: dict) -> str:
 
 
 def render_index(metas: dict[str, dict]) -> str:
-    w, h = 860, 214
+    w, h = 860, 245
     rows_data = [
         ("fairshare", "FairShare", "Mobile · Fintech", "Flutter · Dart", "CI/CD ✓", TEAL),
+        ("attendflow", "AttendFlow", "Mobile · Utility", "Flutter · Dart", "CI/CD ✓", "#6366F1"),
         ("budget-planner", "Budget Planner", "Full-Stack Web", "Next.js · Prisma · PG", "Active", CYAN),
         ("forage-midas", "Midas Core", "Backend · Fintech", "Java · JPMC Forage", "Complete", "#F59E0B"),
         ("learn-git", "Learn Git", "Foundations", "Git & GitHub", "Archive", MUTED),

@@ -108,6 +108,7 @@ flowchart LR
     A --> D["🏦 Backend &amp;<br/>Fintech"]
 
     B --> B1["FairShare<br/>Flutter · Bitmask DP · CI/CD"]
+    B --> B2["AttendFlow<br/>Flutter · Exact Math · CI/CD"]
     C --> C1["Budget Planner<br/>Next.js 16 · Prisma · PG"]
     D --> D1["Midas Core<br/>Java · JPMC Forage"]
 
@@ -116,12 +117,13 @@ flowchart LR
     classDef leaf fill:#0d1117,stroke:#14B8A6,stroke-width:1.5px,color:#5EEAD4
     class A root
     class B,C,D mid
-    class B1,C1,D1 leaf
+    class B1,B2,C1,D1 leaf
 ```
 
 <div align="center">
 
 <a href="https://github.com/opdhoble-dignity2005/fairshare"><img width="49%" src="https://raw.githubusercontent.com/opdhoble-dignity2005/opdhoble-dignity2005/main/assets/cards/fairshare.svg" alt="FairShare — offline-first Flutter expense splitter" /></a>
+<a href="https://github.com/opdhoble-dignity2005/attendflow"><img width="49%" src="https://raw.githubusercontent.com/opdhoble-dignity2005/opdhoble-dignity2005/main/assets/cards/attendflow.svg" alt="AttendFlow — offline-first Flutter attendance tracker" /></a>
 <a href="https://github.com/opdhoble-dignity2005/budget-planner"><img width="49%" src="https://raw.githubusercontent.com/opdhoble-dignity2005/opdhoble-dignity2005/main/assets/cards/budget-planner.svg" alt="Budget Planner — Next.js + Prisma + PostgreSQL expense tracker" /></a>
 <a href="https://github.com/opdhoble-dignity2005/forage-midas"><img width="49%" src="https://raw.githubusercontent.com/opdhoble-dignity2005/opdhoble-dignity2005/main/assets/cards/forage-midas.svg" alt="Midas Core — JPMC Forage Java backend project" /></a>
 
