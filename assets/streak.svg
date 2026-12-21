@@ -34,7 +34,7 @@
 
   <line x1="24" y1="208" x2="396" y2="208" stroke="#25343C"/>
 
-  <text x="84" y="236" text-anchor="middle" class="val" fill="#14B8A6">18</text>
+  <text x="84" y="236" text-anchor="middle" class="val" fill="#14B8A6">21</text>
   <text x="84" y="254" text-anchor="middle" class="lbl">Contributions</text>
 
   <line x1="150" y1="220" x2="150" y2="262" stroke="#25343C"/>
