@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="214" viewBox="0 0 860 214"
+     role="img" aria-label="Project index table">
+  <defs>
+    <style>
+      .hdr { font-family: "JetBrains Mono",Consolas,monospace; font-size: 10.5px; font-weight: 700; fill: #5EEAD4; letter-spacing: 1.4px; }
+      .name { font-family: "Segoe UI",Inter,Helvetica,Arial,sans-serif; font-size: 13.5px; font-weight: 700; fill: #F0F6FC; }
+      .cell { font-family: "Segoe UI",Inter,Helvetica,Arial,sans-serif; font-size: 12.5px; fill: #8B949E; }
+      .stack { font-family: "JetBrains Mono",Consolas,monospace; font-size: 11.5px; fill: #C9D1D9; }
+      .status { font-family: "JetBrains Mono",Consolas,monospace; font-size: 11px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="213" rx="14" fill="#131C22" stroke="#25343C"/>
+  <text x="48" y="38" class="hdr">REPOSITORY</text>
+  <text x="245" y="38" class="hdr">DOMAIN</text>
+  <text x="460" y="38" class="hdr">STACK</text>
+  <text x="705" y="38" class="hdr">STARS</text>
+  <text x="828" y="38" text-anchor="end" class="hdr">STATUS</text>
+  <line x1="20" y1="52" x2="840" y2="52" stroke="#25343C"/>
+  <circle cx="34" cy="83" r="4" fill="#14B8A6"/>  <text x="48" y="88" class="name">FairShare</text>  <text x="245" y="88" class="cell">Mobile · Fintech</text>  <text x="460" y="88" class="stack">Flutter · Dart</text>  <text x="705" y="88" class="cell">&#9733; 0</text>  <text x="828" y="88" text-anchor="end" class="status" fill="#14B8A6">CI/CD ✓</text>
+  <rect x="16" y="99" width="828" height="30" rx="6" fill="#FFFFFF" fill-opacity="0.025"/>
+  <circle cx="34" cy="114" r="4" fill="#38BDF8"/>  <text x="48" y="119" class="name">Budget Planner</text>  <text x="245" y="119" class="cell">Full-Stack Web</text>  <text x="460" y="119" class="stack">Next.js · Prisma · PG</text>  <text x="705" y="119" class="cell">&#9733; 0</text>  <text x="828" y="119" text-anchor="end" class="status" fill="#38BDF8">Active</text>
+  <circle cx="34" cy="145" r="4" fill="#F59E0B"/>  <text x="48" y="150" class="name">Midas Core</text>  <text x="245" y="150" class="cell">Backend · Fintech</text>  <text x="460" y="150" class="stack">Java · JPMC Forage</text>  <text x="705" y="150" class="cell">&#9733; 0</text>  <text x="828" y="150" text-anchor="end" class="status" fill="#F59E0B">Complete</text>
+  <rect x="16" y="161" width="828" height="30" rx="6" fill="#FFFFFF" fill-opacity="0.025"/>
+  <circle cx="34" cy="176" r="4" fill="#8B949E"/>  <text x="48" y="181" class="name">Learn Git</text>  <text x="245" y="181" class="cell">Foundations</text>  <text x="460" y="181" class="stack">Git &amp; GitHub</text>  <text x="705" y="181" class="cell">&#9733; 1</text>  <text x="828" y="181" text-anchor="end" class="status" fill="#8B949E">Archive</text>
+</svg>

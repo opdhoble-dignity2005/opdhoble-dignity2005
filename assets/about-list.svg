@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="212" viewBox="0 0 860 212"
+     role="img" aria-label="Highlights about Om Prafull Dhoble">
+  <defs>
+    <style>
+      .h { font-family: "Segoe UI",Inter,Helvetica,Arial,sans-serif; font-size: 13.5px; font-weight: 700; fill: #E6EDF3; }
+      .d { font-family: "Segoe UI",Inter,Helvetica,Arial,sans-serif; font-size: 13px; fill: #8B949E; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="211" rx="14" fill="#131C22" stroke="#25343C"/>
+  <circle cx="30" cy="35" r="4.5" fill="#14B8A6"/>  <text x="48" y="40" class="h">Full-Stack Web Apps</text>  <text x="232" y="40" class="d">End-to-end Next.js App Router, Prisma &amp; PostgreSQL with clean REST APIs and analytics.</text>
+  <circle cx="30" cy="71" r="4.5" fill="#5EEAD4"/>  <text x="48" y="76" class="h">Mobile Development</text>  <text x="232" y="76" class="d">Offline-first Flutter apps with exact integer currency math, adaptive icons &amp; UPI deep links.</text>
+  <circle cx="30" cy="107" r="4.5" fill="#38BDF8"/>  <text x="48" y="112" class="h">Backend &amp; Fintech</text>  <text x="232" y="112" class="d">Java engineering grounded in the JPMorgan Chase Advanced Software Engineering Forage program.</text>
+  <circle cx="30" cy="143" r="4.5" fill="#10B981"/>  <text x="48" y="148" class="h">Quality &amp; Automation</text>  <text x="232" y="148" class="d">Unit/widget test suites plus GitHub Actions CI/CD for APK, Web builds, and tagged releases.</text>
+  <circle cx="30" cy="179" r="4.5" fill="#F59E0B"/>  <text x="48" y="184" class="h">Let&#x27;s Connect</text>  <text x="232" y="184" class="d">Open to SWE internships &amp; collaborations — reach me at opdhoble2005@gmail.com.</text>
+</svg>

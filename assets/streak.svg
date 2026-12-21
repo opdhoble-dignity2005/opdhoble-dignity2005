@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="290" viewBox="0 0 420 290"
+     role="img" aria-label="GitHub contribution streak">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131C22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="sring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <style>
+      .k { font-family: "JetBrains Mono",Consolas,monospace; font-size: 9.5px; font-weight: 700; fill: #5EEAD4; letter-spacing: 1.8px; }
+      .t { font-family: "Segoe UI",Inter,Helvetica,Arial,sans-serif; font-size: 18px; font-weight: 800; fill: #F0F6FC; }
+      .big { font-family: "Segoe UI",Inter,Helvetica,Arial,sans-serif; font-size: 32px; font-weight: 800; fill: #FFFFFF; }
+      .sub { font-family: "JetBrains Mono",Consolas,monospace; font-size: 9.5px; fill: #8B949E; letter-spacing: 1.2px; }
+      .val { font-family: "Segoe UI",Inter,Helvetica,Arial,sans-serif; font-size: 21px; font-weight: 800; fill: #E6EDF3; }
+      .lbl { font-family: "Segoe UI",Inter,Helvetica,Arial,sans-serif; font-size: 11px; fill: #8B949E; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="419" height="289" rx="15" fill="url(#sbg)" stroke="#25343C"/>
+  <text x="24" y="28" class="k">ACTIVITY &amp; STREAK</text>
+  <text x="24" y="52" class="t">Contribution Pulse</text>
+  <text x="396" y="28" text-anchor="end" class="sub">Dec 21, 2026</text>
+
+  <!-- Ring gauge for current streak -->
+  <circle cx="210.0" cy="134" r="56" fill="none" stroke="#1E2930" stroke-width="10"/>
+  <circle cx="210.0" cy="134" r="56" fill="none" stroke="url(#sring)" stroke-width="10"
+          stroke-linecap="round" stroke-dasharray="41.1 351.9"
+          transform="rotate(-90 210.0 134)"/>
+  <text x="210.0" y="140" text-anchor="middle" class="big">1</text>
+  <text x="210.0" y="159" text-anchor="middle" class="sub">DAY STREAK</text>
+
+  <line x1="24" y1="208" x2="396" y2="208" stroke="#25343C"/>
+
+  <text x="84" y="236" text-anchor="middle" class="val" fill="#14B8A6">17</text>
+  <text x="84" y="254" text-anchor="middle" class="lbl">Contributions</text>
+
+  <line x1="150" y1="220" x2="150" y2="262" stroke="#25343C"/>
+
+  <text x="210" y="236" text-anchor="middle" class="val" fill="#38BDF8">1</text>
+  <text x="210" y="254" text-anchor="middle" class="lbl">Longest Streak</text>
+
+  <line x1="270" y1="220" x2="270" y2="262" stroke="#25343C"/>
+
+  <text x="336" y="236" text-anchor="middle" class="val" fill="#10B981">7</text>
+  <text x="336" y="254" text-anchor="middle" class="lbl">Active Days</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="78" viewBox="0 0 860 78"
+     role="img" aria-label="Contribution Snake">
+  <defs>
+    <linearGradient id="bg-snake" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#131C22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="rule-snake" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .t { font-family: "Segoe UI",Inter,Helvetica,Arial,sans-serif; font-size: 23px; font-weight: 800; fill: #F0F6FC; letter-spacing: -0.3px; }
+      .k { font-family: "JetBrains Mono","SFMono-Regular",Consolas,monospace; font-size: 10px; font-weight: 700; fill: #F59E0B; letter-spacing: 2.2px; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="77" rx="12" fill="url(#bg-snake)" stroke="#25343C"/>
+  <rect x="0.5" y="14" width="4" height="50" rx="2" fill="#F59E0B"/>
+  <rect x="20" y="17" width="44" height="44" rx="11" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.45"/>
+  <g transform="translate(30, 27)" color="#F59E0B"><path d="M3 16c3 0 3-8 6-8s3 8 6 8 3-8 6-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="21" cy="8" r="1.8" fill="currentColor"/></g>
+  <text x="80" y="34" class="k">DAILY COMMIT GRAPH PLAYBACK</text>
+  <text x="80" y="60" class="t">Contribution Snake</text>
+  <rect x="80" y="69" width="756" height="2" rx="1" fill="url(#rule-snake)"/>
+</svg>

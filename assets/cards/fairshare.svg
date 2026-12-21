@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="206" viewBox="0 0 420 206"
+     role="img" aria-label="FairShare — Dart">
+  <defs>
+    <linearGradient id="cbg-fairshare" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131C22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <style>
+      .k { font-family: "JetBrains Mono",Consolas,monospace; font-size: 9.5px; font-weight: 700; fill: #14B8A6; letter-spacing: 1.6px; }
+      .t { font-family: "Segoe UI",Inter,Helvetica,Arial,sans-serif; font-size: 20px; font-weight: 800; fill: #F0F6FC; letter-spacing: -0.3px; }
+      .desc { font-family: "Segoe UI",Inter,Helvetica,Arial,sans-serif; font-size: 12.6px; fill: #8B949E; }
+      .tag { font-family: "JetBrains Mono",Consolas,monospace; font-size: 10px; font-weight: 600; }
+      .meta { font-family: "JetBrains Mono",Consolas,monospace; font-size: 10.5px; fill: #C9D1D9; }
+      .bdg { font-family: "JetBrains Mono",Consolas,monospace; font-size: 9.5px; font-weight: 700; fill: #10B981; letter-spacing: 0.7px; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="419" height="205" rx="15" fill="url(#cbg-fairshare)" stroke="#25343C"/>
+  <rect x="0.5" y="0.5" width="419" height="4" rx="2" fill="#14B8A6"/>
+
+  <text x="22" y="34" class="k">MOBILE · FINTECH</text>
+  <rect x="330" y="20" width="68" height="20" rx="10" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="363.8" y="33.5" text-anchor="middle" class="bdg">CI/CD ✓</text>
+
+  <text x="22" y="64" class="t">FairShare</text>
+  <line x1="22" y1="78" x2="398" y2="78" stroke="#25343C"/>
+
+  <text x="22" y="102" class="desc">Offline-first Flutter group expense splitter with an</text>
+  <text x="22" y="121" class="desc">exact bitmask-DP minimum-transaction solver, UPI Pay deep</text>
+  <text x="22" y="140" class="desc">links, and automated GitHub Actions builds.</text>
+
+  <rect x="22" y="162" width="64" height="22" rx="6" fill="#14B8A6" fill-opacity="0.11" stroke="#14B8A6" stroke-opacity="0.35"/>  <text x="53.8" y="177" text-anchor="middle" class="tag" fill="#14B8A6">Flutter</text>
+  <rect x="92.6" y="162" width="43" height="22" rx="6" fill="#14B8A6" fill-opacity="0.11" stroke="#14B8A6" stroke-opacity="0.35"/>  <text x="114.2" y="177" text-anchor="middle" class="tag" fill="#14B8A6">Dart</text>
+  <rect x="142.8" y="162" width="84" height="22" rx="6" fill="#14B8A6" fill-opacity="0.11" stroke="#14B8A6" stroke-opacity="0.35"/>  <text x="184.8" y="177" text-anchor="middle" class="tag" fill="#14B8A6">Bitmask DP</text>
+  <rect x="233.8" y="162" width="36" height="22" rx="6" fill="#14B8A6" fill-opacity="0.11" stroke="#14B8A6" stroke-opacity="0.35"/>  <text x="252.0" y="177" text-anchor="middle" class="tag" fill="#14B8A6">UPI</text>
+
+  <circle cx="332" cy="173" r="4.5" fill="#00B4AB"/>
+  <text x="342" y="177" class="meta">Dart</text>
+  <text x="398" y="196" text-anchor="end" font-family="JetBrains Mono,Consolas,monospace" font-size="9.5" fill="#5E6E78">&#9733; 0</text>
+</svg>

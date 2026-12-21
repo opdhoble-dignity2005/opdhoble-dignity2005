@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="860" height="320" viewBox="0 0 860 320" role="img"
+     aria-label="Om Prafull Dhoble — profile banner">
+  <defs>
+    <clipPath id="card"><rect width="860" height="320" rx="20"/></clipPath>
+    <clipPath id="portrait"><circle cx="160" cy="152" r="86"/></clipPath>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#131C22"/>
+      <stop offset="100%" stop-color="#0B2223"/>
+    </linearGradient>
+
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#5EEAD4"/>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="18%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#14B8A6" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+    </pattern>
+
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <mask id="sweep">
+      <rect x="0" y="0" width="860" height="320" fill="black"/>
+      <rect x="0" width="860" height="46" fill="url(#beam)">
+        <animate attributeName="y" values="46;214;46" dur="4.6s"
+                 keyTimes="0;0.5;1" calcMode="spline"
+                 keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </rect>
+    </mask>
+
+    <style>
+      .mono { font-family: "JetBrains Mono","SFMono-Regular",Consolas,monospace;
+               font-size: 13px; }
+      .chip { font-family: "JetBrains Mono","SFMono-Regular",Consolas,monospace;
+               font-size: 11px; font-weight: 700; letter-spacing: 1.1px; }
+      .name { font-family: "Segoe UI",Inter,Helvetica,Arial,sans-serif;
+               font-size: 38px; font-weight: 800; fill: #ffffff; letter-spacing: -0.5px; }
+      .role { font-family: "Segoe UI",Inter,Helvetica,Arial,sans-serif;
+               font-size: 13px; font-weight: 700; fill: #7E9AA0; letter-spacing: 2.8px; }
+      .tick { font-family: "JetBrains Mono",Consolas,monospace; font-size: 9.5px; fill: #5EEAD4; letter-spacing: 1.4px; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="860" height="320" fill="url(#bg)"/>
+    <rect width="860" height="320" fill="url(#grid)"/>
+    <rect width="860" height="320" fill="url(#glow)"/>
+
+    <!-- Left: scanned avatar -->
+    <g>
+      <image xlink:href="data:image/png;base64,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2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2e3KrpJMkx3ZkR3ZkR3ZkR3Zkd1l2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zndu9k1u3UwAAAAgEDM37pHGDeLkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkV1cdpfd2K2DKgAgIIqiGxlEE0QQQUSTwrGYDoz7Vz/BPQ92sIMd7GAHO9jBDnawgx3sYAc72F2CXYljn+9szBU3z3qrcZWdslN2yk7ZKbvsZQc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52r2K32a2DEgAAEAiC2L/sRfBlBw/mtwmGhR3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgB7s32E2Sa2fn7Jyds3N2zs7ZOTtn13x2sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MGuEztn5+ycnbNzds7O2Tk7Z+fsnJ2zc3bOztk5O2fn7Jyds2s8ux0A9H4h0sf1o8QAAAAASUVORK5CYII=" x="74" y="66" width="172" height="172"
+             clip-path="url(#portrait)" opacity="0.42" preserveAspectRatio="xMidYMid slice"/>
+
+      <g mask="url(#sweep)">
+        <image xlink:href="data:image/png;base64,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2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2ZEd2e3KrpJMkx3ZkR3ZkR3ZkR3Zkd1l2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zmd2Zndu9k1u3UwAAAAgEDM37pHGDeLkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkR3ZkV1cdpfd2K2DKgAgIIqiGxlEE0QQQUSTwrGYDoz7Vz/BPQ92sIMd7GAHO9jBDnawgx3sYAc72F2CXYljn+9szBU3z3qrcZWdslN2yk7ZKbvsZQc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52r2K32a2DEgAAEAiC2L/sRfBlBw/mtwmGhR3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgB7s32E2Sa2fn7Jyds3N2zs7ZOTtn13x2sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MGuEztn5+ycnbNzds7O2Tk7Z+fsnJ2zc3bOztk5O2fn7Jyds2s8ux0A9H4h0sf1o8QAAAAASUVORK5CYII=" x="74" y="66" width="172" height="172"
+               clip-path="url(#portrait)" preserveAspectRatio="xMidYMid slice"/>
+        <circle cx="160" cy="152" r="86" fill="#14B8A6" fill-opacity="0.18"/>
+      </g>
+
+      <circle cx="160" cy="152" r="86" fill="url(#scanlines)" clip-path="url(#portrait)" opacity="0.45"/>
+
+      <g clip-path="url(#portrait)">
+        <rect x="74" width="172" height="2.4" fill="#5EEAD4">
+          <animate attributeName="y" values="66;238;66" dur="4.6s"
+                   keyTimes="0;0.5;1" calcMode="spline"
+                   keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <circle cx="160" cy="152" r="86" fill="none" stroke="url(#edge)" stroke-width="2.5"/>
+      <circle cx="160" cy="152" r="97" fill="none" stroke="#14B8A6" stroke-opacity="0.55"
+              stroke-width="1.4" stroke-dasharray="16 10">
+        <animateTransform attributeName="transform" type="rotate"
+                          from="0 160 152" to="360 160 152" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="160" cy="152" r="106" fill="none" stroke="#38BDF8" stroke-opacity="0.4"
+              stroke-width="1.2" stroke-dasharray="3 13">
+        <animateTransform attributeName="transform" type="rotate"
+                          from="360 160 152" to="0 160 152" dur="26s" repeatCount="indefinite"/>
+      </circle>
+
+      <g stroke="#5EEAD4" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.88">
+        <path d="M46 70 v-24 h24"/>
+        <path d="M274 70 v-24 h-24"/>
+        <path d="M46 234 v24 h24"/>
+        <path d="M274 234 v24 h-24"/>
+        <animate attributeName="opacity" values="0.9;0.35;0.9" dur="2.8s" repeatCount="indefinite"/>
+      </g>
+
+      <text x="160" y="282" text-anchor="middle" class="tick">&#9672; PROFILE ONLINE &#9672;</text>
+    </g>
+
+    <!-- Right: identity readout -->
+    <text x="320" y="64" class="name">Om Prafull Dhoble</text>
+    <text x="322" y="86" class="role">FULL STACK &#183; MOBILE &#183; FINTECH &#183; BACKEND</text>
+
+    <text x="322" y="122" class="mono"><tspan fill="#5E6E78">&gt; handle  </tspan><tspan fill="#14B8A6">:: </tspan><tspan fill="#5EEAD4">@opdhoble-dignity2005</tspan></text>
+    <text x="322" y="149" class="mono"><tspan fill="#5E6E78">&gt; base    </tspan><tspan fill="#14B8A6">:: </tspan><tspan fill="#E6EDF3">Mumbai, India</tspan></text>
+    <text x="322" y="176" class="mono"><tspan fill="#5E6E78">&gt; focus   </tspan><tspan fill="#14B8A6">:: </tspan><tspan fill="#38BDF8">Next.js · Flutter · Java · PostgreSQL</tspan></text>
+    <text x="322" y="203" class="mono"><tspan fill="#5E6E78">&gt; status  </tspan><tspan fill="#14B8A6">:: </tspan><tspan fill="#10B981">Shipping clean, tested software</tspan></text>
+
+    <rect x="322" y="236" width="87" height="28" rx="6" fill="#5EEAD4" fill-opacity="0.12" stroke="#5EEAD4" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="365.5" y="254" text-anchor="middle" class="chip" fill="#5EEAD4">FLUTTER</text>
+    <rect x="419" y="236" width="87" height="28" rx="6" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="462.5" y="254" text-anchor="middle" class="chip" fill="#38BDF8">NEXT.JS</text>
+    <rect x="516" y="236" width="60" height="28" rx="6" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="546.0" y="254" text-anchor="middle" class="chip" fill="#F59E0B">JAVA</text>
+    <rect x="586" y="236" width="96" height="28" rx="6" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="634.0" y="254" text-anchor="middle" class="chip" fill="#60A5FA">POSTGRES</text>
+    <rect x="692" y="236" width="69" height="28" rx="6" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="726.5" y="254" text-anchor="middle" class="chip" fill="#10B981">CI/CD</text>
+
+    <!-- Animated underline -->
+    <rect x="322" y="286" width="490" height="2" rx="1" fill="#14B8A6" fill-opacity="0.22"/>
+    <rect y="286" width="130" height="2" rx="1" fill="url(#edge)">
+      <animate attributeName="x" values="322;682;322" dur="4.6s"
+               keyTimes="0;0.5;1" calcMode="spline"
+               keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="1" y="1" width="858" height="318" rx="19" fill="none"
+          stroke="url(#edge)" stroke-opacity="0.42" stroke-width="2"/>
+  </g>
+</svg>
